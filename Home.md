@@ -1,0 +1,7 @@
+Welcome to the FITTAPP wiki!
+
+La aplicación que desarrollé en Android Studio presenta un panel de inicio de sesión que se conecta a una base de datos interna para gestionar la autenticación y el registro de usuarios. Una característica destacada es la capacidad de cambiar entre inglés y español, lo que ofrece versatilidad a los usuarios de diferentes idiomas. Además, se incorpora un panel de términos y condiciones de uso para informar a los usuarios sobre las políticas de la aplicación.
+
+La comodidad del usuario se ha tenido en cuenta al implementar botones para recordar el usuario y contraseña, simplificando el proceso de inicio de sesión. Durante el registro, se permite a los usuarios seleccionar su sexo, lo que luego se utiliza para personalizar las pruebas físicas dentro de la aplicación.
+
+Otra característica importante es la funcionalidad que permite a los usuarios acceder a la cámara de su dispositivo para tomar y guardar una foto como avatar de perfil. Además de cumplir con los requisitos mínimos, la aplicación va más allá al utilizar múltiples Activities y Fragments, gestionar datos en GitHub o BitBucket, y utilizar diálogos personalizados para mejorar la experiencia del usuario. También hemos creado una Wiki que proporciona instrucciones detalladas sobre cómo utilizar la aplicación, lo que facilita a los usuarios familiarizarse y aprovechar al máximo todas las funcionalidades ofrecidas.
